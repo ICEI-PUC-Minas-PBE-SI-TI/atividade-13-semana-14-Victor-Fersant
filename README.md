@@ -16,8 +16,8 @@ Sugerimos o uso das seguintes ferramentas acessíveis: [FullCalendar](https://fu
 
 **Print da tela com a implementação**
 
-Foi feita a criação de um cadastro de receitas utilizando API, armazenando os dados no navegador.
+Foi feita a criação de um cadastro de receitas utilizando API, armazenando os dados no navegador e apresentando os dados numa tabela através do Chart.js.
 
 ![print](img/print1.png)
 
-<<  COLOQUE A IMAGEM DA TELA 2 AQUI >>
+![print](img/print2.png)

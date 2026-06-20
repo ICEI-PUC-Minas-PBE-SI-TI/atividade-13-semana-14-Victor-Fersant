@@ -1,38 +1,76 @@
-* { box-sizing: border-box; font-family: Arial, sans-serif; }
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-body { margin: 0; background: #f4f4f4; }
+body {
+    margin: 0;
+    background: #f4f4f4;
+}
 
 header {
-  background: #333;
-  color: white;
-  padding: 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    background: #333;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-header a { color: #FFCE56; text-decoration: none; }
+header a {
+    color: #FFCE56;
+    text-decoration: none;
+}
 
 .container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 30px;
-  padding: 30px;
-  justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px;
+    justify-content: center;
 }
 
-.form-card, .lista-card, .grafico-card {
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  padding: 20px;
+.form-card,
+.lista-card,
+.grafico-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
 }
 
-.grafico-card { width: 450px; }
+.grafico-card {
+    width: 450px;
+}
 
-form label { display: block; margin-top: 10px; font-weight: bold; }
-form input, form select { width: 100%; padding: 8px; margin-top: 5px; }
-form button { margin-top: 15px; padding: 10px 15px; cursor: pointer; }
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
 
-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
-th, td { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; }
+form input,
+form select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+form button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
