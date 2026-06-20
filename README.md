@@ -9,15 +9,15 @@ Sugerimos o uso das seguintes ferramentas acessíveis: [FullCalendar](https://fu
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Victor Fernandes dos Santos
+- Matrícula: 928768
+- Proposta de projeto escolhida: Receitas
+- Breve descrição sobre seu projeto: Página dedicada para cadastrar receitas culinárias, também apresentando gráficos com o percentual de receitas por categoria e receitas por tempo de preparo.
 
 **Print da tela com a implementação**
 
-<< Coloque aqui uma breve explicação da implementação feita nesta etapa>>
+Foi feita a criação de um cadastro de receitas utilizando API, armazenando os dados no navegador.
 
-<<  COLOQUE A IMAGEM DA TELA 1 AQUI >>
+![print](img/print1.png)
 
 <<  COLOQUE A IMAGEM DA TELA 2 AQUI >>

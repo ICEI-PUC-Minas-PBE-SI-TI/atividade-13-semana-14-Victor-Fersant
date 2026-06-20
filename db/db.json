@@ -1,18 +1,44 @@
-{
-  "usuarios": [
-    {
-      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
-      "login": "admin",
-      "senha": "123",
-      "nome": "Administrador do Sistema",
-      "email": "admin@abc.com"
-    },
-    {
-      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
-      "login": "user",
-      "senha": "123",
-      "nome": "Usuario Comum",
-      "email": "user@abc.com"
-    }
-  ]
-}
+[
+  {
+    "id": 1,
+    "nome": "bolo",
+    "categoria": "doces",
+    "tempoPreparo": 20
+  },
+  {
+    "id": 3,
+    "nome": "Caipirinha",
+    "categoria": "bebidas",
+    "tempoPreparo": 10
+  },
+  {
+    "id": 4,
+    "nome": "Lasanha",
+    "categoria": "massas",
+    "tempoPreparo": 90
+  },
+  {
+    "id": 5,
+    "nome": "Pudim",
+    "categoria": "doces",
+    "tempoPreparo": 75
+  },
+  {
+    "id": 1781977015914,
+    "nome": "Strogonoff",
+    "categoria": "doces",
+    "tempoPreparo": 35
+  },
+  {
+    "id": 1781977046670,
+    "nome": "Abobrinha",
+    "categoria": "doces",
+    "tempoPreparo": 50
+  },
+  {
+    "id": 1781978378884,
+    "nome": "biscoito frito",
+    "categoria": "salgados",
+    "tempoPreparo": 65
+  }
+]
